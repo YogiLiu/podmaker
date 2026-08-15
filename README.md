@@ -1,3 +1,5 @@
+
+
 # Podmaker
 
 *Read this document in other languages: [English](README.md), [简体中文](README.zh_CN.md)*
@@ -33,7 +35,7 @@ Install multiple extra dependencies simultaneously using `podmaker[extra1,extra2
 ## Configuration
 
 Before diving into this tool, craft a configuration file, a TOML file to be precise.
-By default, the file resides at `${WORK_DIR}/config.toml`. Customize the path using the `-c` or `--config` option.
+By default, the file resides at `config.toml` in the current working directory. Customize the path using the `-c` or `--config` option.
 An example configuration file can be found at [config.example.toml](https://github.com/YogiLiu/podmaker/blob/main/config.example.toml).
 
 ## Usage
